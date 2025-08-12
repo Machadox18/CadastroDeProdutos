@@ -1,4 +1,4 @@
-package com.shaulin.crud.model;
+package com.shaulin.crud.productDtos;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

@@ -1,4 +1,4 @@
-package com.shaulin.crud;
+package com.shaulin.crud.services;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

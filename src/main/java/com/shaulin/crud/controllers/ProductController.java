@@ -1,7 +1,7 @@
 package com.shaulin.crud.controllers;
 
-import com.shaulin.crud.dtos.ProductDto;
-import com.shaulin.crud.model.Product;
+import com.shaulin.crud.productDtos.ProductDto;
+import com.shaulin.crud.productDtos.Product;
 import com.shaulin.crud.repositories.ProductRepository;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
